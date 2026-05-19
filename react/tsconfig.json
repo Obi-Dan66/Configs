@@ -8,6 +8,7 @@
     /* Bundler */
     "moduleResolution": "bundler",
 
+    /* Paths */
     "paths": {
       "@/*": ["./src/app/*"],
       "@metronic/*": ["./src/_metronic/*"],

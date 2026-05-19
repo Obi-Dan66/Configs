@@ -5,7 +5,6 @@ export default antfu(
     react: true,
     typescript: true,
     ignores: [
-      '**/_metronic', // vendor files
       'build', // build output
       'node_modules', // dependencies
     ],

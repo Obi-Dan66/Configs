@@ -123,24 +123,4 @@ const nextConfig = withNextIntl({
 
 let finalConfig = withBundleAnalyzer(nextConfig)
 
-if (process.env.SENTRY_AUTH_TOKEN) {
-    const { withSentryConfig } = require('@sentry/nextjs')
-
-    finalConfig = withSentryConfig(finalConfig, {
-        org: 'foxentry-app',
-        project: 'frontend',
-        sentryUrl: 'https://glitchtip.dev.fxtr.fun/',
-
-        silent: !process.env.CI,
-        widenClientFileUpload: true,
-        reactComponentAnnotation: { enabled: true },
-
-        tunnelRoute: '/api/monitoring',
-
-        errorHandler: (err) => {
-            console.warn('[Sentry] build will continue – failed to reach Sentry:', err.message)
-        },
-    })
-}
-
 module.exports = finalConfig
