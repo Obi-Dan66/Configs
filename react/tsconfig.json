@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "jsx": "react-jsx",
+    "lib": ["dom", "dom.iterable", "esnext", "ES2020"],
+    "module": "esnext",
+
+    /* Bundler */
+    "moduleResolution": "bundler",
+
+    "paths": {
+      "@/*": ["./src/app/*"],
+      "@metronic/*": ["./src/_metronic/*"],
+      "@c": ["./src/constants.ts"],
+      "@dto/*": ["./src/app/DTO/*"],
+      "@response/*": ["./src/app/DTO/Foxentry/Response/*"],
+      "@request/*": ["./src/app/DTO/Foxentry/Request/*"],
+      "@providers/*": ["./src/app/providers/*"],
+      "@hooks/*": ["./src/app/hooks/*"],
+      "@components/*": ["./src/app/components/*"],
+      "@modules/*": ["./src/app/modules/*"],
+      "@utils/*": ["./src/app/utils/*"],
+      "@services/*": ["./src/app/services/*"],
+      "@assets/*": ["./src/assets/*"],
+      "@foxentry/*": ["./src/app/modules/foxentry/*"],
+      "@domain/*": ["./src/app/domain/*"]
+    },
+    "resolveJsonModule": true,
+
+    "types": ["vitest/globals", "vite/client"],
+    "allowImportingTsExtensions": true,
+
+    "allowJs": true,
+    /* Linting */
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noEmit": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "tailwind.config.ts", "rsbuild.config.ts"]
+}
